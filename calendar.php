@@ -4,8 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer:wght@100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.min.js">
 </head>
+<style>
+    *{
+        font-family: "Noto Sans Khmer", sans-serif!important;
+        font-size: 18px!important;
+    }
+</style>
 <body>
     <?php
         date_default_timezone_set("Asia/Bangkok");
@@ -41,30 +48,30 @@
             9  => '៩',
             0 => '០'
         ];
-        $khDayNum = $khmerNumbers[date('j')];
-        echo $khDayNum;
-
+        $khmerNumD = strtr($numD, $khmerNumbers);
+        $khmerNumYear = strtr($year, $khmerNumbers);
+        
         switch($day){
             case "Mon": 
-                echo "<h1 class='text-light bg-green'>ថ្ងៃចន្ទ៍ ទី $numD ខែ $khmerMonths[$month] ឆ្នាំ $year</h1>";
+                echo "<h1 class='text-light bg-green'>ថ្ងៃចន្ទ៍ ទី $khmerNumD ខែ $khmerMonths[$month] ឆ្នាំ $khmerNumYear</h1>";
                 break; 
             case "Tue": 
-                echo "<h1 class='text-light bg-green'>ថ្ងៃអង្គារ ទី $numD ខែ $khmerMonths[$month] ឆ្នាំ $year</h1>";
+                echo "<h1 class='text-light bg-green'>ថ្ងៃអង្គារ ទី $khmerNumD ខែ $khmerMonths[$month] ឆ្នាំ $khmerNumYear</h1>";
                 break; 
             case "Wed": 
-                echo "<h1 class='text-light bg-green'>ថ្ងៃពុធ ទី $numD ខែ $khmerMonths[$month] ឆ្នាំ $year</h1>";
+                echo "<h1 class='text-light bg-green'>ថ្ងៃពុធ ទី $khmerNumD ខែ $khmerMonths[$month] ឆ្នាំ $khmerNumYear</h1>";
                 break; 
             case "Thu": 
-                echo "<h1 class='text-light bg-green'>ថ្ងៃ​ ព្រហស្បតិ៍​ ទី $numD ខែ $khmerMonths[$month] ឆ្នាំ $year</h1>";
+                echo "<h1 class='text-light bg-green'>ថ្ងៃ​ ព្រហស្បតិ៍​ ទី $khmerNumD ខែ $khmerMonths[$month] ឆ្នាំ $khmerNumYear</h1>";
                 break;             
             case "Fri": 
-                echo "<h1 class='text-light bg-green'>ថ្ងៃ សុក្រ ទី $numD ខែ $khmerMonths[$month] ឆ្នាំ $year</h1>";
+                echo "<h1 class='text-light bg-green'>ថ្ងៃ សុក្រ ទី $khmerNumD ខែ $khmerMonths[$month] ឆ្នាំ $khmerNumYear</h1>";
                 break;             
             case "Sat": 
-                echo "<h1 class='text-light bg-green'>ថ្ងៃ សៅរ៍ ទី $numD ខែ $khmerMonths[$month] ឆ្នាំ $year</h1>";
+                echo "<h1 class='text-light bg-green'>ថ្ងៃ សៅរ៍ ទី $khmerNumD ខែ $khmerMonths[$month] ឆ្នាំ $khmerNumYear</h1>";
                 break; 
             case "Sun": 
-                echo "<h1 class='text-light bg-green'>ថ្ងៃ អាទិត្យ ទី $numD ខែ $khmerMonths[$month] ឆ្នាំ $year</h1>";
+                echo "<h1 class='text-light bg-green'>ថ្ងៃ អាទិត្យ ទី $khmerNumD ខែ $khmerMonths[$month] ឆ្នាំ $khmerNumYear</h1>";
                 break; 
         }
     ?>
