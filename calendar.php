@@ -53,13 +53,13 @@
         
         switch($day){
             case "Mon": 
-                echo "<h1 class='text-light bg-green'>ថ្ងៃចន្ទ៍ ទី $khmerNumD ខែ $khmerMonths[$month] ឆ្នាំ $khmerNumYear</h1>";
+                echo "<h1 class='text-light bg-green'>ថ្ងៃ ចន្ទ៍ ទី $khmerNumD ខែ $khmerMonths[$month] ឆ្នាំ $khmerNumYear</h1>";
                 break; 
             case "Tue": 
-                echo "<h1 class='text-light bg-green'>ថ្ងៃអង្គារ ទី $khmerNumD ខែ $khmerMonths[$month] ឆ្នាំ $khmerNumYear</h1>";
+                echo "<h1 class='text-light bg-green'>ថ្ងៃ អង្គារ ទី $khmerNumD ខែ $khmerMonths[$month] ឆ្នាំ $khmerNumYear</h1>";
                 break; 
             case "Wed": 
-                echo "<h1 class='text-light bg-green'>ថ្ងៃពុធ ទី $khmerNumD ខែ $khmerMonths[$month] ឆ្នាំ $khmerNumYear</h1>";
+                echo "<h1 class='text-light bg-green'>ថ្ងៃ ពុធ ទី $khmerNumD ខែ $khmerMonths[$month] ឆ្នាំ $khmerNumYear</h1>";
                 break; 
             case "Thu": 
                 echo "<h1 class='text-light bg-green'>ថ្ងៃ​ ព្រហស្បតិ៍​ ទី $khmerNumD ខែ $khmerMonths[$month] ឆ្នាំ $khmerNumYear</h1>";
